@@ -1,6 +1,6 @@
 cask "lightning-assist" do
-  version "2.6.8"
-  sha256 "00f8fce08f5888d7bd85d19d3eac9f776e293da3d25dc73ce8018f985b1c2224"
+  version "2.7.0"
+  sha256 "8f497541c45a01928ded1a4243c93ac7dc5dec8181cc1ea48feeaba75a215e3d"
 
   url "https://lightning-assist-releases.site/releases/#{version}/Lightning-Assist-#{version}-universal-mac.dmg",
       verified: "lightning-assist-releases.site/"
